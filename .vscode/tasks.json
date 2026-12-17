@@ -1,0 +1,8 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    { "label": "1. Check setup", "type": "process", "command": "${workspaceFolder}\\.venv\\Scripts\\python.exe", "args": ["src/step0_check_setup.py"], "problemMatcher": [] },
+    { "label": "2. Quick test", "type": "process", "command": "${workspaceFolder}\\.venv\\Scripts\\python.exe", "args": ["run_all.py", "--quick"], "problemMatcher": [] },
+    { "label": "3. Full run", "type": "process", "command": "${workspaceFolder}\\.venv\\Scripts\\python.exe", "args": ["run_all.py"], "problemMatcher": [] }
+  ]
+}

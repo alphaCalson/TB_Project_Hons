@@ -1,0 +1,6 @@
+.venv/
+data/
+work/
+work_quick/
+results_quick/
+__pycache__/
